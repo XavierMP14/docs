@@ -1,0 +1,20 @@
+{
+    "explorer.autoRevealExclude": {
+        "": true
+    },
+    "debug.allowBreakpointsEverywhere": true,
+    "extensions.closeExtensionDetailsOnViewChange": true,
+    "scm.alwaysShowActions": true,
+    "scm.alwaysShowRepositories": true,
+    "extensions.autoRestart": true,
+    "extensions.experimental.deferredStartupFinishedActivation": true,
+    "extensions.webWorker": true,
+    "extensions.allowOpenInModalEditor": true,
+    "terminal.integrated.accessibleViewFocusOnCommandExecution": true,
+    "remote.autoForwardPortsSource": "hybrid",
+    "remote.localPortHost": "allInterfaces",
+    "remote.otherPortsAttributes": {
+        "elevateIfNeeded": true,
+        "requireLocalPort": true
+    }
+}

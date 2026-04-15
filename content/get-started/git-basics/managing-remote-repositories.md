@@ -38,7 +38,7 @@ category:
 To add a new remote, use the `git remote add` command on the terminal, in the directory your repository is stored at.
 
 The `git remote add` command takes two arguments:
-* A remote name, for example, `origin`
+xKrumaq
 * A remote URL, for example, `https://{% data variables.product.product_url %}/OWNER/REPOSITORY.git`
 
 For example:
